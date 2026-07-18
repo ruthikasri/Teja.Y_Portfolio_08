@@ -1,0 +1,713 @@
+/* ==========================================
+   responsive.css
+   Responsive Design
+========================================== */
+
+/* ==========================================
+   Large Desktop (1600px+)
+========================================== */
+
+@media (min-width:1600px){
+
+    .container{
+
+        max-width:1500px;
+
+    }
+
+}
+
+/* ==========================================
+   Laptop (1200px)
+========================================== */
+
+@media (max-width:1200px){
+
+    section{
+
+        padding:90px 8%;
+
+    }
+
+}
+
+/* ==========================================
+   Tablet Landscape (992px)
+========================================== */
+
+@media (max-width:992px){
+
+    /* Navbar */
+
+    .nav-links{
+
+        position:fixed;
+
+        top:80px;
+
+        right:-100%;
+
+        width:280px;
+
+        height:calc(100vh - 80px);
+
+        background:var(--surface);
+
+        flex-direction:column;
+
+        justify-content:flex-start;
+
+        align-items:flex-start;
+
+        padding:40px;
+
+        gap:25px;
+
+        transition:.4s;
+
+        box-shadow:-10px 0 25px rgba(0,0,0,.3);
+
+    }
+
+    .nav-links.active{
+
+        right:0;
+
+    }
+
+    .menu-btn{
+
+        display:flex;
+
+        cursor:pointer;
+
+        font-size:28px;
+
+    }
+
+    /* Hero */
+
+    .hero{
+
+        display:flex;
+
+        flex-direction:column-reverse;
+
+        text-align:center;
+
+        gap:60px;
+
+    }
+
+    .hero-left{
+
+        width:100%;
+
+    }
+
+    .hero-right{
+
+        width:100%;
+
+        display:flex;
+
+        justify-content:center;
+
+    }
+
+    .hero-right img{
+
+        width:320px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+        flex-wrap:wrap;
+
+    }
+
+    /* Grid */
+
+    .grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+/* ==========================================
+   Tablet Portrait (768px)
+========================================== */
+
+@media (max-width:768px){
+
+.hero{
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    justify-content:center;
+
+    text-align:center;
+
+    gap:20px;
+
+}
+
+.hero-right img{
+
+    width:220px;
+
+    height:220px;
+
+}
+
+.hero-left{
+    order:2;
+}
+
+.hero-right{
+    order:1;
+}
+
+    section{
+
+        padding:80px 7%;
+
+    }
+
+    .section-title{
+
+        font-size:38px;
+
+    }
+
+    .section-subtitle{
+
+        font-size:16px;
+
+    }
+
+    .hero h1{
+
+        font-size:52px;
+
+    }
+
+    .hero h2{
+
+        font-size:28px;
+
+    }
+
+.hero-text{
+
+    max-width:320px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+    .grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .skills-grid,
+
+    .projects-grid,
+
+    .certificate-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .timeline{
+
+        padding-left:20px;
+
+    }
+
+    .contact-container{
+
+        grid-template-columns:1fr;
+
+    }
+
+    footer{
+
+        text-align:center;
+
+    }
+
+    .navbar{
+
+    padding:15px 25px;
+
+}
+
+.nav-right{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:18px;
+
+}
+
+.hero-text{
+
+    max-width:320px;
+
+    margin:auto;
+
+    line-height:1.8;
+
+}
+
+.experience-card{
+
+    flex-direction:column;
+    align-items:center;
+    text-align:center;
+
+}
+
+.experience-header{
+
+    width:100%;
+    align-items:center;
+
+}
+
+.experience-body{
+
+    width:100%;
+
+}
+
+.company-logo img{
+
+    width:140px;
+    height:140px;
+
+}
+
+
+}
+
+/* ==========================================
+   Mobile (576px)
+========================================== */
+
+@media (max-width:576px){
+
+    section{
+        padding:70px 25px;
+    }
+
+    .logo{
+        font-size:24px;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero h2{
+        font-size:22px;
+    }
+
+    .hero-text{
+        font-size:15px;
+        line-height:1.8;
+    }
+
+    .hero-right img{
+        width:240px;
+    }
+
+    .btn{
+        width:100%;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .section-title{
+        font-size:32px;
+    }
+
+    .project-card,
+    .certificate-card,
+    .skill-category,
+    .contact-card{
+        padding:25px;
+    }
+
+}
+/* ==========================================
+   Small Mobile (400px)
+========================================== */
+
+@media (max-width:400px){
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .hero h2{
+
+        font-size:18px;
+
+    }
+
+    .section-title{
+
+        font-size:28px;
+
+    }
+
+    .logo{
+
+        font-size:22px;
+
+    }
+
+    .navbar{
+
+        padding:15px 20px;
+
+    }
+
+}
+
+/* ==========================================
+   Landscape Mobile
+========================================== */
+
+@media (max-height:500px){
+
+    .hero{
+
+        padding-top:120px;
+
+    }
+
+}
+
+/* ==========================================
+   Utility Responsive Classes
+========================================== */
+
+.hide-mobile{
+
+    display:block;
+
+}
+
+.show-mobile{
+
+    display:none;
+
+}
+
+@media(max-width:768px){
+
+    .hide-mobile{
+
+        display:none;
+
+    }
+
+    .show-mobile{
+
+        display:block;
+
+    }
+
+}
+
+/* ==========================================
+   Responsive Images
+========================================== */
+
+img{
+
+    max-width:100%;
+
+    height:auto;
+
+}
+
+/* ==========================================
+   Responsive Tables
+========================================== */
+
+table{
+
+    width:100%;
+
+    overflow-x:auto;
+
+    display:block;
+
+}
+
+/* ==========================================
+   Responsive Videos
+========================================== */
+
+iframe,
+
+video{
+
+    width:100%;
+
+    height:auto;
+
+}
+
+/* ==========================================
+   Prevent Horizontal Scroll
+========================================== */
+
+html,
+
+body{
+
+    overflow-x:hidden;
+
+}
+
+/*==============================
+    Statistics Responsive
+==============================*/
+
+@media(max-width:992px){
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media(max-width:576px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:992px){
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+@media(max-width:992px){
+
+.about-grid{
+
+grid-template-columns:1fr;
+
+text-align:center;
+
+}
+
+.about-info{
+
+grid-template-columns:1fr;
+
+}
+
+.about-image{
+
+max-width:350px;
+
+margin:auto;
+
+}
+
+}
+
+/*==========================================
+        Education Responsive
+==========================================*/
+
+@media(max-width:768px){
+
+.timeline{
+
+margin-left:10px;
+
+}
+
+.timeline-item{
+
+padding-left:60px;
+
+}
+
+.timeline::before{
+
+left:18px;
+
+}
+
+.timeline-dot{
+
+left:5px;
+
+}
+
+.timeline-content h3{
+
+font-size:22px;
+
+}
+
+}
+
+/*==========================================
+        Skills Responsive
+==========================================*/
+
+@media(max-width:768px){
+
+.skills-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.skill-category{
+
+padding:25px;
+
+}
+
+.skill-header h3{
+
+font-size:22px;
+
+}
+
+}
+
+/*==========================================
+    Certificate Responsive
+==========================================*/
+
+@media(max-width:768px){
+
+.certificate-grid{
+
+grid-template-columns:1fr;
+
+}
+
+}
+
+/*==========================================
+        Experience Responsive
+==========================================*/
+
+@media(max-width:768px){
+
+.experience-header{
+
+flex-direction:column;
+display:flex;
+text-align:center;
+
+}
+
+.company-logo{
+
+margin:auto;
+
+}
+
+}
+
+/*==========================================
+        Experience Responsive
+==========================================*/
+
+@media (max-width:992px){
+
+    .experience-card{
+        flex-direction:column;
+        gap:35px;
+    }
+
+    .experience-header{
+        width:100%;
+        text-align:center;
+    }
+
+    .company-logo{
+        display:flex;
+        justify-content:center;
+    }
+
+    .experience-title span{
+        justify-content:center;
+    }
+
+}
+
+@media (max-width:576px){
+
+    .experience-card{
+        padding:25px;
+    }
+
+    .company-logo img{
+        width:130px;
+        height:130px;
+    }
+
+    .experience-title h3{
+        font-size:22px;
+    }
+
+    .experience-title h4{
+        font-size:18px;
+    }
+
+    .experience-body p{
+        font-size:15px;
+        text-align:left;
+    }
+
+    .experience-skills{
+        justify-content:center;
+    }
+
+}

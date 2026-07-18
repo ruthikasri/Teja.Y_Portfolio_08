@@ -1,0 +1,408 @@
+/* ==========================================
+   themes.css
+   Theme Management
+   Default Theme : Dark
+========================================== */
+
+/* ==========================================
+   Global Theme Transition
+========================================== */
+
+html,
+body,
+section,
+header,
+footer,
+nav,
+.card,
+button,
+a,
+input,
+textarea,
+select,
+img,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+span,
+div{
+
+    transition:
+        background-color .35s ease,
+        color .35s ease,
+        border-color .35s ease,
+        box-shadow .35s ease;
+
+}
+
+/* ==========================================
+   DARK THEME (Default)
+========================================== */
+
+body{
+
+    background:var(--bg);
+
+    color:var(--white);
+
+}
+
+/* ==========================================
+   LIGHT THEME
+========================================== */
+
+body.light-theme{
+
+    --primary:#0284C7;
+    --secondary:#0891B2;
+
+    --bg:#F8FAFC;
+    --surface:#FFFFFF;
+    --card:#FFFFFF;
+
+    --white:#111827;
+    --gray:#64748B;
+
+    --border:rgba(15,23,42,.08);
+
+    --gradient:
+        linear-gradient(
+        135deg,
+        #0284C7,
+        #06B6D4);
+
+    background:var(--bg);
+
+    color:var(--white);
+
+}
+
+/* ==========================================
+   Navbar
+========================================== */
+
+body.light-theme .navbar{
+
+    background:rgba(255,255,255,.85);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(0,0,0,.08);
+
+}
+
+body:not(.light-theme) .navbar{
+
+    background:rgba(15,23,42,.55);
+
+    backdrop-filter:blur(18px);
+
+    border-bottom:1px solid rgba(255,255,255,.06);
+
+}
+
+/* ==========================================
+   Cards
+========================================== */
+
+body.light-theme .card{
+
+    background:#FFFFFF;
+
+    color:#111827;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+
+}
+
+body:not(.light-theme) .card{
+
+    background:rgba(255,255,255,.03);
+
+}
+
+/* ==========================================
+   Buttons
+========================================== */
+
+body.light-theme .btn-outline{
+
+    border:2px solid var(--primary);
+
+    color:var(--primary);
+
+}
+
+body.light-theme .btn-outline:hover{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ==========================================
+   Sections
+========================================== */
+
+body.light-theme section{
+
+    background:transparent;
+
+}
+
+/* ==========================================
+   Inputs
+========================================== */
+
+input,
+textarea{
+
+    background:var(--surface);
+
+    color:var(--white);
+
+    border:1px solid var(--border);
+
+}
+
+input::placeholder,
+textarea::placeholder{
+
+    color:var(--gray);
+
+}
+
+/* ==========================================
+   Footer
+========================================== */
+
+body.light-theme footer{
+
+    background:#FFFFFF;
+
+    border-top:1px solid rgba(0,0,0,.08);
+
+}
+
+body:not(.light-theme) footer{
+
+    background:#0A0F1C;
+
+}
+
+/* ==========================================
+   Loader
+========================================== */
+
+body.light-theme #loader{
+
+    background:#F8FAFC;
+
+    color:#111827;
+
+}
+
+/* ==========================================
+   Scrollbar
+========================================== */
+
+body.light-theme::-webkit-scrollbar-track{
+
+    background:#E2E8F0;
+
+}
+
+body.light-theme::-webkit-scrollbar-thumb{
+
+    background:var(--primary);
+
+}
+
+/* ==========================================
+   Progress Bar
+========================================== */
+
+body.light-theme #progress-bar{
+
+    background:var(--gradient);
+
+}
+
+/* ==========================================
+   Selection
+========================================== */
+
+body.light-theme ::selection{
+
+    background:var(--primary);
+
+    color:#fff;
+
+}
+
+/* ==========================================
+   Theme Toggle Button
+========================================== */
+
+#theme-toggle{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:center;
+
+    background:var(--card);
+
+    color:var(--primary);
+
+    font-size:18px;
+
+    transition:.35s;
+
+}
+
+#theme-toggle:hover{
+
+    transform:rotate(180deg);
+
+    box-shadow:0 0 20px rgba(56,189,248,.4);
+
+}
+
+/* ==========================================
+   Glass Effect Utility
+========================================== */
+
+.glass{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(16px);
+
+    border:1px solid rgba(255,255,255,.08);
+
+}
+
+body.light-theme .glass{
+
+    background:rgba(255,255,255,.75);
+
+    border:1px solid rgba(0,0,0,.08);
+
+}
+
+/* ==========================================
+   Hero Gradient Text
+========================================== */
+
+.gradient-text{
+
+    background:var(--gradient);
+
+    -webkit-background-clip:text;
+
+    -webkit-text-fill-color:transparent;
+
+    background-clip:text;
+
+}
+
+/* ==========================================
+   Smooth Theme Animation
+========================================== */
+
+body{
+
+    animation:themeFade .3s ease;
+
+}
+
+@keyframes themeFade{
+
+    from{
+
+        opacity:.95;
+
+    }
+
+    to{
+
+        opacity:1;
+
+    }
+
+}
+
+/* ===========================
+   Theme Toggle Button
+=========================== */
+
+#theme-toggle{
+
+    width:48px;
+    height:48px;
+
+    border:none;
+    outline:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:rgba(255,255,255,.08);
+
+    color:var(--primary);
+
+    font-size:20px;
+
+    transition:.35s;
+
+}
+
+#theme-toggle:hover{
+
+    transform:rotate(180deg) scale(1.1);
+
+    background:var(--primary);
+
+    color:#fff;
+
+    box-shadow:0 0 20px rgba(56,189,248,.5);
+
+}
+
+body.light-theme #theme-toggle{
+
+    background:#ffffff;
+
+    color:#0284C7;
+
+}
+
+body.light-theme #theme-toggle:hover{
+
+    background:#0284C7;
+
+    color:#fff;
+
+}

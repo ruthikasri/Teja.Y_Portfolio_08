@@ -1,0 +1,358 @@
+/* ==========================================
+   animations.css
+   Portfolio Animations
+========================================== */
+
+/* ========= Fade In ========= */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+/* ========= Fade Up ========= */
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========= Fade Down ========= */
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ========= Fade Left ========= */
+
+@keyframes fadeLeft {
+    from {
+        opacity: 0;
+        transform: translateX(-60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ========= Fade Right ========= */
+
+@keyframes fadeRight {
+    from {
+        opacity: 0;
+        transform: translateX(60px);
+    }
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ========= Zoom In ========= */
+
+@keyframes zoomIn {
+    from {
+        opacity: 0;
+        transform: scale(.8);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* ========= Floating ========= */
+
+@keyframes float {
+
+    0% {
+        transform: translateY(0px);
+    }
+
+    50% {
+        transform: translateY(-15px);
+    }
+
+    100% {
+        transform: translateY(0px);
+    }
+
+}
+
+/* ========= Pulse ========= */
+
+@keyframes pulse {
+
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+
+}
+
+/* ========= Glow ========= */
+
+@keyframes glow {
+
+    0% {
+        box-shadow: 0 0 10px rgba(56,189,248,.3);
+    }
+
+    50% {
+        box-shadow: 0 0 35px rgba(56,189,248,.8);
+    }
+
+    100% {
+        box-shadow: 0 0 10px rgba(56,189,248,.3);
+    }
+
+}
+
+/* ========= Rotate ========= */
+
+@keyframes rotate360 {
+
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+
+/* ========= Gradient Animation ========= */
+
+@keyframes gradientMove {
+
+    0% {
+        background-position: left;
+    }
+
+    50% {
+        background-position: right;
+    }
+
+    100% {
+        background-position: left;
+    }
+
+}
+
+/* ========= Shimmer ========= */
+
+@keyframes shimmer {
+
+    0% {
+        background-position: -500px 0;
+    }
+
+    100% {
+        background-position: 500px 0;
+    }
+
+}
+
+/* ========= Hero Image Float ========= */
+
+.hero-right img {
+
+    animation: float 4s ease-in-out infinite;
+
+}
+
+/* ========= Buttons ========= */
+
+.btn {
+
+    transition: .35s;
+
+}
+
+.btn:hover {
+
+    transform: translateY(-6px);
+
+}
+
+/* ========= Cards ========= */
+
+.card {
+
+    transition: .4s;
+
+}
+
+.card:hover {
+
+    transform: translateY(-10px) scale(1.02);
+
+}
+
+/* ========= Navigation Links ========= */
+
+.nav-links a {
+
+    position: relative;
+
+    transition: .3s;
+
+}
+
+.nav-links a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+
+    bottom: -5px;
+
+    width: 0;
+
+    height: 2px;
+
+    background: var(--primary);
+
+    transition: .35s;
+
+}
+
+.nav-links a:hover::after {
+
+    width: 100%;
+
+}
+
+/* ========= Social Icons ========= */
+
+.social-icons a {
+
+    transition: .3s;
+
+}
+
+.social-icons a:hover {
+
+    transform: translateY(-6px) rotate(8deg);
+
+}
+
+/* ========= Project Cards ========= */
+
+.project-card {
+
+    overflow: hidden;
+
+}
+
+.project-card img {
+
+    transition: .45s;
+
+}
+
+.project-card:hover img {
+
+    transform: scale(1.08);
+
+}
+
+/* ========= Skill Cards ========= */
+
+.skill-card {
+
+    transition: .35s;
+
+}
+
+.skill-card:hover {
+
+    transform: translateY(-8px);
+
+    box-shadow: 0 15px 40px rgba(56,189,248,.25);
+
+}
+
+/* ========= Certificate Cards ========= */
+
+.certificate-card {
+
+    transition: .35s;
+
+}
+
+.certificate-card:hover {
+
+    transform: scale(1.04);
+
+}
+
+/* ========= Scroll Reveal Classes ========= */
+
+.fade-up {
+
+    animation: fadeUp .8s ease forwards;
+
+}
+
+.fade-left {
+
+    animation: fadeLeft .8s ease forwards;
+
+}
+
+.fade-right {
+
+    animation: fadeRight .8s ease forwards;
+
+}
+
+.fade-down {
+
+    animation: fadeDown .8s ease forwards;
+
+}
+
+.zoom-in {
+
+    animation: zoomIn .8s ease forwards;
+
+}
+
+/* ========= Loader ========= */
+
+.loader-circle {
+
+    animation:
+        spin 1s linear infinite,
+        glow 2s ease infinite;
+
+}
